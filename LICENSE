@@ -1,0 +1,7 @@
+This project is distributed under the terms of the Apache License Version 2.0 (Apache 2.0)
+
+The code authored by the IIP project team is additionally made available under the [MIT License](LICENSE.MIT).
+However, because this project uses libaries licensed under MIT and Apache 2.0, the distribution of the complete combined work is subject to the terms of the Apache 2.0 license. The different libraries used can be viewed here [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md): 
+
+A copy of the Apache 2.0 license is included in this repository under [LICENSE.APACHE2](LICENSE.APACHE2).
+A copy of the MIT license for the original contributions of the authors is also provided under [LICENSE.MIT](LICENSE.MIT).
